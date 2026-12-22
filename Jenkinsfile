@@ -11,14 +11,14 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Checking python application'
-                bat '"C:\Users\jeevi\AppData\Local\Microsoft\WindowsApps\python.exe" -m py_compile app.py'
+                bat '"C:\\Users\\jeevi\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe" -m py_compile app.py'
             }
         }
 
         stage('Test') {
             steps {
                 echo 'Executing automated tests'
-                bat '"C:\Users\jeevi\AppData\Local\Microsoft\WindowsApps\python.exe" -m unittest app'
+                bat '"C:\\Users\\jeevi\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe" -m unittest app'
             }
         }
     }
