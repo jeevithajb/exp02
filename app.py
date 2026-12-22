@@ -14,10 +14,10 @@ class TestApp(unittest.TestCase):
         self.assertEqual(add(20,40),50)
 
     def test_sub(self):
-        self.assertEqual(sub(20,10),10)
+        self.assertEqual(sub(20,100),10)
 
     def test_mul(self):
-        self.assertEqual(mul(5,4),20)
+        self.assertEqual(mul(9,4),10)
 
 if __name__ == "__main__":
     print("Calculator")
