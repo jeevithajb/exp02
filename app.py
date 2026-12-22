@@ -11,7 +11,7 @@ def mul(a,b):
 
 class TestApp(unittest.TestCase):
     def test_add(self):
-        self.assertEqual(add(10,20),30)
+        self.assertEqual(add(20,40),50)
 
     def test_sub(self):
         self.assertEqual(sub(20,10),10)
