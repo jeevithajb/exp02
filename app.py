@@ -11,10 +11,10 @@ def mul(a,b):
 
 class TestApp(unittest.TestCase):
     def test_add(self):
-        self.assertEqual(add(20,40),50)
+        self.assertEqual(add(200,40),50)
 
     def test_sub(self):
-        self.assertEqual(sub(20,100),10)
+        self.assertEqual(sub(20,100),100)
 
     def test_mul(self):
         self.assertEqual(mul(9,4),10)
